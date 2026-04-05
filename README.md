@@ -57,6 +57,11 @@ npm install
 bun --bun next dev
 ```
 
+or use webpack bundler if turbopack throwing errors:
+```bash
+bun --bun next dev --webpack
+```
+
 or with npm:
 ```bash
 npm run dev

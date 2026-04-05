@@ -19,7 +19,7 @@ const Dashboard = () => {
           style={{ backgroundColor: "var(--bg-card)", borderColor: "var(--border)" }}
         >
           <h2 className="text-xl font-bold mb-3 shrink-0" style={{ color: "var(--text-primary)" }}>
-            Spending Breakdown
+            Balance Trend
           </h2>
           <div className="flex-1 min-h-0 w-full">
             <LineChart />
@@ -32,7 +32,7 @@ const Dashboard = () => {
         >
           <div className="flex items-center justify-between mb-2 shrink-0">
             <h2 className="text-xl font-bold" style={{ color: "var(--text-primary)" }}>
-              Balance Trend
+              Spending Breakdown
             </h2>
             <Link href="/spending-categories" className="text-blue-500 hover:underline text-sm whitespace-nowrap">
               Detailed view &#8594;
