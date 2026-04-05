@@ -16,7 +16,7 @@ basically its a dashboard where you can:
 - it is responsive on different screen sizes like phone, tablet, or desktop — it should work on all of them
 
 ---
-
+ 
 ## pages
 
 **Home** — shows the main dashboard with cards and charts
